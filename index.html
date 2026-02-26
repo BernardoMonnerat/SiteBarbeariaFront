@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!--navBar-->
+   <nav class="navbar bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white fw-bold">Estilo Livre</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2 fw-bold" type="search" placeholder="pesquise aqui" aria-label="Search"/>
+      <button class="btn btn-buttoncolor" type="submit">Buscar</button>
+    </form>
+  </div>
+</nav>
+
+    <!--Header-->
+    <header class="bg-primary">
+      <h1 class="text-center text-white pt-5">Corte. Barba. Resenha.</h1>
+      <p class="text-center text-white pb-5">Tradição em cada detalhe, excelência em cada traço.</p>
+    </header>
+
+    <!--Cortes de cabelo-->
+    <main>
+      <section>
+        <div class="container">
+          <h2 class="py-4 fw-bold text-center">Veja aqui os melhores cortes e os mais pedidos na barbearia!</h2>
+          <div class="row g-3 justify-content-center">
+            <div class="col-md-6  col-lg-4">
+              <div class="card h-100 text-center" style="width: 18rem;">
+              <img src="https://placehold.co/600x400" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Corte Americano (Fade/Taper)</h5>
+                <p class="card-text">O queridinho das barbearias modernas. Esse corte foca no degradê apenas nas laterais e na nuca, mantendo o topo com mais volume e os contornos (o "pezinho") bem marcados e definidos. É a escolha ideal para quem busca um visual limpo, atual e que valoriza o formato do rosto sem radicalizar no topo.</p>
+                <a href="#" class="btn btn-primary">Ver corte</a>
+              </div>
+            </div>
+            </div>
+             <div class="col-md-6  col-lg-4">
+            <div class="card h-100 text-center" style="width: 18rem;">
+              <img src="https://placehold.co/600x400" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Disfarçado (Degradê Completo)</h5>
+                <p class="card-text">A técnica do degradê levada ao nível máximo de perfeição. Nele, a transição entre a pele (ou o pente mais baixo) e o topo do cabelo é feita de forma tão suave que você não vê onde um pente termina e o outro começa. É um corte versátil, técnico e extremamente estiloso, perfeito para quem quer um visual impecável e moderno.</p>
+                <a href="#" class="btn btn-primary">Ver corte</a>
+              </div>
+            </div>
+          </div>
+           <div class="col-md-6  col-lg-4">
+            <div class="card h-100 text-center" style="width: 18rem;">
+              <img src="https://placehold.co/600x400" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Corte Social</h5>
+                <p class="card-text">O clássico que nunca sai de moda. Caracteriza-se por laterais e nuca baixas, mas cortadas com tesoura ou pentes de máquina mais altos, mantendo um visual equilibrado e elegante. É a escolha perfeita para ambientes profissionais ou para o homem que prefere um estilo discreto, polido e de fácil manutenção no dia a dia.</p>
+                <a href="#" class="btn btn-primary">Ver corte</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+      
+
+      <!--Depoimentos dos clientes-->
+
+
+      <section class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-12 col-lg-8">
+      
+      <div id="carouselExampleCaptions" class="carousel slide shadow-lg rounded overflow-hidden">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/cliente1.jpg" class="d-block w-100 custom-carousel-img" alt="Cliente 1">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>João Silva</h5>
+              <p>"O melhor corte social que já fiz! Atendimento nota 10."</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/cliente2.jpg" class="d-block w-100 custom-carousel-img" alt="Cliente 2">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>Marcos Oliveira</h5>
+              <p>"Ambiente sensacional e profissionais de elite. Recomendo!"</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/cliente3.jpg" class="d-block w-100 custom-carousel-img" alt="Cliente 3">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>Lucas Souza</h5>
+              <p>"O degradê disfarçado ficou perfeito. Virei cliente fiel."</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!--Formulario De Contato-->
+  <section>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-12 col-lg-8 pb-5">
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Full name</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="João Silva Jesus">
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+          </div>
+          <button type="button" class="btn btn-dark">Enviar</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+    </main>
+
+   <footer class="bg-primary py-5">
+      <p class="text-white text-center ">&copy; Estilo Livre - Todos os direitos <strong>reservados</strong></p>
+   </footer>
+    
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

@@ -1,0 +1,11 @@
+@use 'variaveis';
+
+.btn-buttoncolor {
+    background-color: $buttoncolor;
+    border-color: $buttoncolor;
+    color: #000000; 
+    
+    &:hover {
+        background-color: darken($buttoncolor, 20%); 
+    }
+}
